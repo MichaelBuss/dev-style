@@ -20,4 +20,4 @@ An entry earns its place when the implementation is done, still true, and someth
 
 ## When a reference graduates
 
-If the same piece gets copied into a third project, it stops being a reference and becomes a package: move the implementation here, publish via Changesets (npm + JSR), and depend on it everywhere. See the README's *Shared code* section. Until that third copy exists, links win.
+If the same piece gets copied into a third project, it stops being a reference and becomes a package: move the implementation here, publish via Changesets (npm only), and depend on it everywhere. See the README's *Shared code* section. Until that third copy exists, links win.

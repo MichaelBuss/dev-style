@@ -19,4 +19,4 @@ Copy `AGENTS.md` into the new repo's root (trimmed to what applies), or point th
 
 ## Shared code — deliberately not yet
 
-Some functionality shows up in more than one package. Today those live where they were built and get linked from [`reference-implementations.md`](./reference-implementations.md). If a piece gets copied a third time, that's the signal: move the real implementation here, publish it (Changesets, npm + JSR — same as every other package), and have the consumers depend on it. Until then, links beat a half-extracted shared package; don't pre-extract.
+Some functionality shows up in more than one package. Today those live where they were built and get linked from [`reference-implementations.md`](./reference-implementations.md). If a piece gets copied a third time, that's the signal: move the real implementation here, publish it (Changesets, npm only — same as every other package), and have the consumers depend on it. Until then, links beat a half-extracted shared package; don't pre-extract.

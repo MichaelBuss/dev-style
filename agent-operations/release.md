@@ -14,7 +14,7 @@ Releases run through [Changesets](https://github.com/changesets/changesets). Ver
 
 1. PRs land on `main`, each carrying zero or more `.changeset/*.md` files.
 2. On any push to `main` with pending changesets, `changesets/action` opens or updates the Version Packages PR: bump kinds summed, manifests + `CHANGELOG.md` written.
-3. Merging that PR is the release: the workflow publishes (npm via trusted publishing: OIDC, `--provenance`; JSR alongside when applicable), tags, and creates the GitHub Release. A version already on a registry is skipped, so re-runs and docs-only merges stay green.
+3. Merging that PR is the release: the workflow publishes to npm (trusted publishing: OIDC, `--provenance`), tags, and creates the GitHub Release. A version already on npm is skipped, so re-runs and docs-only merges stay green.
 
 ## Config
 

@@ -54,4 +54,4 @@ Every repo exposes the same meta-script, and work isn't done until it's green:
 - **pnpm**, `packageManager` pinned in `package.json`, `"type": "module"`, `engines` set (`node >= 22` floor).
 - **TypeScript 7 / tsgo** where the toolchain allows.
 - **Changesets** for versioning — see [`agent-operations/release.md`](./agent-operations/release.md). `@changesets/changelog-github`, `access: "public"`, `baseBranch: main`.
-- Public packages publish to **npm** (trusted publishing, OIDC, `--provenance`) and **JSR** at the same version when JSR makes sense.
+- Public packages publish to **npm** only (trusted publishing, OIDC, `--provenance`). No JSR.
