@@ -21,4 +21,5 @@ If you remember nothing else:
 - **Resolvers over booleans.** When a library must guess, hand the consumer facts and take a small decision back — don't grow a boolean per case.
 - **Changesets.** Every behavior-changing PR ships a changeset; version fields are never edited by hand.
 - **Bleeding edge is fine.** Backwards compat is not a default goal — take the new major, raise the floor, break your own APIs rather than growing compat props.
+- **English inside, Danish outside.** Repo and folder names, code, docs and issues are English. Text that family or Danish users see is Danish. Web addresses may be Danish, with æ → ae, ø → oe, å → aa. A Danish product name is an exception, only without æ, ø, å (`tavlen`).
 - **Finish with the checks.** `typecheck && lint && fmt:check && test` before work counts as done.
