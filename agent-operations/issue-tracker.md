@@ -2,9 +2,10 @@
 
 Issues live as GitHub issues in this repo. Use the `gh` CLI for all operations.
 
+Run `gh` as the account that owns the repo. If your setup has a wrapper for that, use it.
+
 ## Conventions
 
-- **Account**: `gh` must act as the repo owner. In zsh the wrapper does it. Agents elsewhere use `~/Developer/personal/rootstock/bin/gh-as <owner> ...`.
 - **Create an issue**: `gh issue create --title "..." --body "..."`. Use a heredoc for multi-line bodies.
 - **Read an issue**: `gh issue view <n> --comments`, filtering comments by `jq` and also fetching labels.
 - **List issues**: `gh issue list --state open --json number,title,body,labels,comments --jq '[.[] | {number, title, body, labels: [.labels[].name], comments: [.comments[].body]}]'` with appropriate `--label` and `--state` filters.
