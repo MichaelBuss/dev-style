@@ -13,7 +13,7 @@ Bleeding edge is fine; backwards compatibility is not a goal for most projects. 
 - **Tailwind CSS v4** + **CVA** for variants + `tailwind-merge`. Component `class` props are only for positioning/layout — never appearance.
 - **Vite** for bundling.
 - Backend: **Drizzle ORM** + Postgres, **better-auth** where auth is needed.
-- UI primitives from an accessible headless library (Kobalte on Solid) — don't rebuild dialogs and popovers.
+- UI: native elements first, Kobalte 2 as the fallback on Solid — see [`web-ui.md`](./web-ui.md#components).
 
 ## Lint & format
 

@@ -9,6 +9,7 @@ Segmented by kind. Each file stands alone; `AGENTS.md` is the entry point AIs sh
 | Philosophy | [`philosophy/api-design.md`](./philosophy/api-design.md) | API design principles — from the JS Copenhagen talk *"APIs without implementation anxiety"* |
 | Language | [`typescript-style.md`](./typescript-style.md) | Strict TypeScript, written as if Matt Pocock is reviewing |
 | Tooling | [`tooling.md`](./tooling.md) | TanStack, oxlint + oxfmt, Changesets, pnpm, Vitest, Zod |
+| Web UI | [`web-ui.md`](./web-ui.md) | Browser policy, native elements first, accessibility, Solid 2, TanStack Intent |
 | Structure | [`code-organization.md`](./code-organization.md) | Files, naming, components, testing, domain docs |
 | Agent ops | [`agent-operations/`](./agent-operations/) | Issue tracker, triage labels, releases, domain docs — how agents work in my repos |
 | Reference | [`reference-implementations.md`](./reference-implementations.md) | Links to real, done implementations worth reading before re-solving (passkeys → `wro`, …) |
