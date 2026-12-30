@@ -14,7 +14,7 @@ Before creating a new component, hook, or utility — **search the codebase firs
 
 - Check existing UI primitives before building a new one.
 - Check the shared utils module before writing a helper (`nonNullable`, `objectEntries`, …).
-- Use the headless primitive library for accessible interactive elements — don't rebuild from scratch.
+- Use native elements for accessible interaction first, then the headless library — see [`web-ui.md`](./web-ui.md#components).
 - Use CVA variants to extend existing component styles — don't write one-off CSS.
 
 ## Components

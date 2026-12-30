@@ -8,7 +8,8 @@ This repo is Michael's development style, collected for reuse. Read the kinds re
 2. **Designing any public surface** — a component API, a hook, a package, an endpoint → [`philosophy/api-design.md`](./philosophy/api-design.md)
 3. **Creating files, components, or tests** → [`code-organization.md`](./code-organization.md)
 4. **Solving a known problem** (auth, passkeys, env validation, …) → check [`reference-implementations.md`](./reference-implementations.md) before writing anything new
-5. **Working with issues, releases, or domain docs** → [`agent-operations/`](./agent-operations/)
+5. **Building or changing a web UI**, or setting up a Solid app → [`web-ui.md`](./web-ui.md)
+6. **Working with issues, releases, or domain docs** → [`agent-operations/`](./agent-operations/)
 
 ## The non-negotiables
 
