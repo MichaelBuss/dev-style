@@ -6,9 +6,11 @@ For every web UI. Worked example: `apps/web` in [`MichaelBuss/tavlen`](https://g
 
 Support the newest version of each browser engine only. Do not add polyfills.
 
+Safari and Chromium first. A feature that both ship is fine to use, even when Firefox does not have it yet, if Firefox still works with the plain fallback and no extra code (for example `appearance: base-select` falls back to a native `<select>`). Do not write or keep a second version for Firefox (human, 2026-12-31: mostly personal projects, used in Safari).
+
 ## Components
 
-- **Native element first**, where all newest engines support it: `<dialog>` + `showModal()`, `popover` + `commandfor`, `<details name>`, native radios, checkbox switches, `datetime-local`.
+- **Native element first**, where Safari and Chromium support it: `<dialog>` + `showModal()`, `popover` + `commandfor`, `<details name>`, native radios, checkbox switches, `datetime-local`.
 - **Kobalte 2 is the fallback** (on Solid), for what native elements cannot do. Import it per component.
 - **Compose; do not branch.** When a control needs another form at another size (a segmented toggle on wide screens, a button with a popover on narrow ones), make two components and swap them. Do not build one component with two modes inside it.
 - **Builder functions over compound components.** A builder such as `createSheet()` returns typed prop sets for real native elements, and wires ids, `commandfor` and ARIA. Add compound components only as sugar over builders, never as the only API.
