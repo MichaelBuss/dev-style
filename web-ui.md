@@ -10,6 +10,7 @@ Support the newest version of each browser engine only. Do not add polyfills.
 
 - **Native element first**, where all newest engines support it: `<dialog>` + `showModal()`, `popover` + `commandfor`, `<details name>`, native radios, checkbox switches, `datetime-local`.
 - **Kobalte 2 is the fallback** (on Solid), for what native elements cannot do. Import it per component.
+- **Compose; do not branch.** When a control needs another form at another size (a segmented toggle on wide screens, a button with a popover on narrow ones), make two components and swap them. Do not build one component with two modes inside it.
 - **Builder functions over compound components.** A builder such as `createSheet()` returns typed prop sets for real native elements, and wires ids, `commandfor` and ARIA. Add compound components only as sugar over builders, never as the only API.
 
 ## Accessibility
